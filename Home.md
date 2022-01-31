@@ -5,4 +5,5 @@
 - [x] continue from https://realpython.com/python-typer-cli/#get-the-to-do-database-ready-for-use
 - [x] continue from https://realpython.com/python-typer-cli/#communicate-with-the-cli
 - [x] continue from https://realpython.com/python-typer-cli/#write-the-controller-class-todoer
-- [ ] continue from https://realpython.com/python-typer-cli/#implement-the-add-cli-command
+- [x] continue from https://realpython.com/python-typer-cli/#implement-the-add-cli-command
+- [ ] continue from https://realpython.com/python-typer-cli/#implement-the-list-command
